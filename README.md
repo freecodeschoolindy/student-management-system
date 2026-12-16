@@ -204,3 +204,8 @@
   * Create an hours available table for volunteers so they can denote exact hours
 
 * Set type of lecture (add type field to Lecture model)
+## Modified Version
+
+This repository is forked by FarzanaBiji.
+
+Student Management System project.
